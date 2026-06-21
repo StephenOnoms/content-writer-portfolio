@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stephen Tiliki — Senior Content Writer | Financial Services, Fintech & iGaming</title>
+<meta name="description" content="Stephen Tiliki — Senior content writer specialising in forex, fintech, and regulated financial content.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink: #1A1530;
+    --violet: #5B2A9D;
+    --violet-bright: #7C3FE0;
+    --violet-deep: #3D1560;
+    --lilac-tint: #F3EEFC;
+    --lilac-tint-2: #ECE4FB;
+    --paper: #FFFFFF;
+    --mint: #1FAE7A;
+    --mint-tint: #E6F7F0;
+    --slate: #6B6580;
+    --slate-light: #9690AB;
+    --border: #E7E1F5;
+    --radius-lg: 20px;
+    --radius-md: 14px;
+    --radius-sm: 10px;
+    --shadow: 0 4px 24px rgba(91, 42, 157, 0.08);
+    --shadow-lg: 0 12px 40px rgba(91, 42, 157, 0.14);
+    --maxw: 1180px;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Sora', sans-serif; font-weight:700; letter-spacing:-0.02em; color:var(--ink);}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .mono{font-family:'JetBrains Mono', monospace;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px;}
+  ::selection{background:var(--violet-bright); color:#fff;}
+  :focus-visible{outline:3px solid var(--violet-bright); outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ===== NAV ===== */
+  .nav{
+    position:sticky; top:0; z-index:100;
+    background:rgba(255,255,255,0.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{
+    max-width:var(--maxw); margin:0 auto; padding:14px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .nav-brand{font-family:'Sora'; font-weight:800; font-size:1.05rem; letter-spacing:-0.01em;}
+  .nav-brand span{color:var(--violet-bright);}
+  .nav-links{display:flex; gap:6px; list-style:none; align-items:center;}
+  .nav-links a{
+    font-size:0.92rem; font-weight:600; color:var(--slate);
+    padding:8px 16px; border-radius:999px; transition:all 0.18s ease;
+  }
+  .nav-links a:hover{background:var(--lilac-tint); color:var(--violet-deep);}
+  .nav-cta{
+    background:var(--violet-bright) !important; color:#fff !important;
+    padding:10px 20px !important;
+  }
+  .nav-cta:hover{background:var(--violet-deep) !important;}
+  .nav-toggle{display:none; background:none; border:none; cursor:pointer; padding:6px;}
+  .nav-toggle span{display:block; width:22px; height:2px; background:var(--ink); margin:5px 0; border-radius:2px;}
+
+  @media (max-width: 860px){
+    .nav-links{
+      position:fixed; top:62px; left:0; right:0; background:#fff;
+      flex-direction:column; align-items:stretch; padding:12px 20px 20px;
+      border-bottom:1px solid var(--border); box-shadow:var(--shadow-lg);
+      display:none; gap:2px;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:12px 16px;}
+    .nav-toggle{display:block;}
+  }
+
+  /* ===== TICKER (signature element) ===== */
+  .ticker-strip{
+    background:var(--ink); color:#fff; overflow:hidden; white-space:nowrap;
+    padding:9px 0; font-family:'JetBrains Mono'; font-size:0.78rem; letter-spacing:0.04em;
+  }
+  .ticker-track{display:inline-flex; gap:48px; animation:scroll-ticker 32s linear infinite;}
+  .ticker-track span{display:inline-flex; align-items:center; gap:8px; opacity:0.92;}
+  .ticker-up{color:#4ADE80;}
+  @keyframes scroll-ticker{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-50%);}
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    padding:84px 0 70px;
+    background:linear-gradient(180deg, var(--lilac-tint) 0%, #fff 100%);
+    position:relative; overflow:hidden;
+  }
+  .hero-inner{
+    max-width:var(--maxw); margin:0 auto; padding:0 28px;
+    display:grid; grid-template-columns:1.15fr 0.85fr; gap:56px; align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    background:#fff; border:1px solid var(--border); color:var(--violet-deep);
+    font-size:0.82rem; font-weight:600; padding:7px 16px; border-radius:999px;
+    margin-bottom:22px; box-shadow:var(--shadow);
+  }
+  .eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--mint);}
+  .hero h1{font-size:clamp(2.3rem, 4.2vw, 3.4rem); line-height:1.08; margin-bottom:20px;}
+  .hero h1 .accent{color:var(--violet-bright);}
+  .hero-sub{font-size:1.13rem; color:var(--slate); max-width:540px; margin-bottom:32px;}
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 26px; border-radius:999px; font-weight:600; font-size:0.96rem;
+    transition:all 0.18s ease; cursor:pointer; border:none;
+  }
+  .btn-primary{background:var(--violet-bright); color:#fff; box-shadow:0 8px 24px rgba(124,63,224,0.32);}
+  .btn-primary:hover{background:var(--violet-deep); transform:translateY(-2px);}
+  .btn-ghost{background:#fff; color:var(--ink); border:1.5px solid var(--border);}
+  .btn-ghost:hover{border-color:var(--violet-bright); color:var(--violet-deep);}
+
+  .hero-photo-wrap{position:relative; display:flex; justify-content:center;}
+  .hero-photo{
+    width:300px; height:300px; border-radius:50%; overflow:hidden;
+    border:6px solid #fff; box-shadow:var(--shadow-lg); position:relative; z-index:2;
+  }
+  .hero-photo img{width:100%; height:100%; object-fit:cover;}
+  .hero-blob{
+    position:absolute; width:340px; height:340px; border-radius:50%;
+    background:linear-gradient(135deg, var(--violet-bright), var(--mint));
+    opacity:0.18; filter:blur(6px); z-index:1;
+  }
+  .stat-chip{
+    position:absolute; background:#fff; border-radius:var(--radius-md);
+    box-shadow:var(--shadow-lg); padding:12px 16px; z-index:3;
+    border:1px solid var(--border);
+  }
+  .stat-chip .num{font-family:'Sora'; font-weight:800; font-size:1.3rem; color:var(--violet-deep); line-height:1;}
+  .stat-chip .label{font-size:0.72rem; color:var(--slate); margin-top:2px; font-weight:600;}
+  .chip-1{top:-6px; left:-30px;}
+  .chip-2{bottom:6px; right:-36px;}
+
+  @media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr; text-align:left;}
+    .hero-photo-wrap{order:-1; margin-bottom:8px;}
+    .chip-1, .chip-2{display:none;}
+  }
+
+  /* ===== SECTION GENERIC ===== */
+  section{padding:78px 0;}
+  .section-head{max-width:640px; margin-bottom:46px;}
+  .section-tag{
+    font-family:'JetBrains Mono'; font-size:0.78rem; font-weight:600;
+    color:var(--violet-bright); text-transform:uppercase; letter-spacing:0.08em;
+    margin-bottom:12px; display:block;
+  }
+  .section-head h2{font-size:clamp(1.7rem, 3vw, 2.3rem); margin-bottom:14px;}
+  .section-head p{color:var(--slate); font-size:1.05rem;}
+  .bg-tint{background:var(--lilac-tint);}
+
+  /* ===== ABOUT ===== */
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:start;}
+  .about-grid p{margin-bottom:18px; color:var(--ink); font-size:1.01rem;}
+  .about-grid p.lead{font-size:1.18rem; font-weight:500; color:var(--ink);}
+  .process-list{display:flex; flex-direction:column; gap:18px;}
+  .process-item{
+    display:flex; gap:16px; background:#fff; border:1px solid var(--border);
+    border-radius:var(--radius-md); padding:20px; box-shadow:var(--shadow);
+  }
+  .process-num{
+    font-family:'Sora'; font-weight:800; color:var(--violet-bright);
+    font-size:1.1rem; flex-shrink:0; width:32px;
+  }
+  .process-item h4{font-size:1rem; margin-bottom:4px;}
+  .process-item p{font-size:0.92rem; color:var(--slate); margin:0;}
+  .client-tags{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px;}
+  .client-tag{
+    background:#fff; border:1px solid var(--border); padding:8px 16px;
+    border-radius:999px; font-size:0.86rem; font-weight:600; color:var(--violet-deep);
+  }
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr;}}
+
+  /* ===== CARDS / SAMPLES ===== */
+  .card-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;}
+  .card-grid.two{grid-template-columns:repeat(2, 1fr);}
+  @media (max-width:900px){.card-grid, .card-grid.two{grid-template-columns:1fr;}}
+
+  .sample-card{
+    background:#fff; border:1px solid var(--border); border-radius:var(--radius-lg);
+    padding:28px; box-shadow:var(--shadow); display:flex; flex-direction:column;
+    transition:transform 0.22s ease, box-shadow 0.22s ease;
+  }
+  .sample-card:hover{transform:translateY(-4px); box-shadow:var(--shadow-lg);}
+  .sample-tag{
+    display:inline-block; font-size:0.72rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:0.05em; padding:5px 12px; border-radius:999px; margin-bottom:14px;
+    width:fit-content;
+  }
+  .tag-forex{background:var(--lilac-tint-2); color:var(--violet-deep);}
+  .tag-fintech{background:var(--mint-tint); color:#117D55;}
+  .tag-igaming{background:#FFF1E0; color:#B0610B;}
+  .tag-format{background:#F0F0F5; color:var(--slate);}
+
+  .sample-card h3{font-size:1.18rem; margin-bottom:10px; line-height:1.3;}
+  .sample-card .excerpt{
+    color:var(--slate); font-size:0.94rem; flex-grow:1; margin-bottom:18px;
+    border-left:3px solid var(--lilac-tint-2); padding-left:14px; font-style:italic;
+  }
+  .sample-meta{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top:16px; border-top:1px solid var(--border); margin-top:auto;
+  }
+  .read-link{
+    font-size:0.88rem; font-weight:700; color:var(--violet-bright);
+    display:inline-flex; align-items:center; gap:6px;
+  }
+  .read-link:hover{color:var(--violet-deep);}
+  .read-link svg{width:14px; height:14px;}
+  .word-count{font-size:0.78rem; color:var(--slate-light); font-family:'JetBrains Mono';}
+
+  /* ===== LANDING PAGE PREVIEW CARDS ===== */
+  .lp-preview{
+    background:linear-gradient(135deg, var(--violet-deep), var(--violet-bright));
+    border-radius:var(--radius-md); padding:22px; color:#fff; margin-bottom:18px;
+    min-height:140px; display:flex; flex-direction:column; justify-content:center;
+  }
+  .lp-preview.mint{background:linear-gradient(135deg, #0E7A56, var(--mint));}
+  .lp-preview .lp-headline{font-family:'Sora'; font-weight:700; font-size:1.15rem; margin-bottom:6px;}
+  .lp-preview .lp-sub{font-size:0.84rem; opacity:0.88;}
+  .lp-preview .lp-btn{
+    margin-top:14px; background:#fff; color:var(--violet-deep); font-size:0.78rem;
+    font-weight:700; padding:8px 16px; border-radius:999px; width:fit-content;
+  }
+  .lp-preview.mint .lp-btn{color:#0E7A56;}
+
+  /* ===== EXPAND / MODAL ===== */
+  .modal-overlay{
+    display:none; position:fixed; inset:0; background:rgba(26,21,48,0.55);
+    z-index:200; padding:40px 20px; overflow-y:auto; backdrop-filter:blur(2px);
+  }
+  .modal-overlay.active{display:block;}
+  .modal-box{
+    background:#fff; max-width:760px; margin:0 auto; border-radius:var(--radius-lg);
+    padding:40px; position:relative; box-shadow:var(--shadow-lg);
+  }
+  .modal-close{
+    position:absolute; top:20px; right:20px; background:var(--lilac-tint);
+    border:none; width:36px; height:36px; border-radius:50%; cursor:pointer;
+    font-size:1.1rem; color:var(--violet-deep); display:flex; align-items:center; justify-content:center;
+  }
+  .modal-box h3{font-size:1.4rem; margin-bottom:18px; padding-right:30px;}
+  .modal-box .modal-tag{margin-bottom:16px;}
+  .modal-body{font-size:0.96rem; color:var(--ink); white-space:pre-line;}
+  .modal-body p{margin-bottom:14px;}
+  .modal-footer-link{
+    display:inline-flex; align-items:center; gap:8px; margin-top:24px;
+    background:var(--violet-bright); color:#fff; padding:12px 22px;
+    border-radius:999px; font-weight:600; font-size:0.92rem;
+  }
+  .modal-footer-link:hover{background:var(--violet-deep);}
+
+  /* ===== TABS ===== */
+  .tab-bar{
+    display:flex; gap:8px; flex-wrap:wrap; margin-bottom:40px;
+    border-bottom:1px solid var(--border); padding-bottom:0;
+  }
+  .tab-btn{
+    background:none; border:none; padding:12px 20px; font-weight:600;
+    font-size:0.94rem; color:var(--slate); cursor:pointer; position:relative;
+    border-radius:10px 10px 0 0; transition:color 0.18s ease;
+  }
+  .tab-btn:hover{color:var(--violet-deep);}
+  .tab-btn.active{color:var(--violet-deep);}
+  .tab-btn.active::after{
+    content:''; position:absolute; bottom:-1px; left:0; right:0; height:3px;
+    background:var(--violet-bright); border-radius:3px 3px 0 0;
+  }
+  .tab-panel{display:none;}
+  .tab-panel.active{display:block;}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--ink); color:#fff; padding:64px 0 32px;}
+  .footer-grid{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px; margin-bottom:44px;}
+  footer h4{color:#fff; font-size:0.95rem; margin-bottom:16px;}
+  footer p{color:#B8B2CC; font-size:0.92rem; margin-bottom:8px;}
+  footer a{color:#B8B2CC; font-size:0.92rem; display:block; margin-bottom:10px; transition:color 0.18s ease;}
+  footer a:hover{color:#fff;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.12); padding-top:24px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-size:0.84rem; color:#8B85A3;
+  }
+  @media (max-width:760px){.footer-grid{grid-template-columns:1fr;}}
+
+  /* generic helpers */
+  .center{text-align:center;}
+  .mt{margin-top:20px;}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">Stephen Tiliki <span>·</span> Content</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#forex">Forex &amp; Trading</a></li>
+      <li><a href="#fintech">Fintech &amp; Payments</a></li>
+      <li><a href="#igaming">iGaming</a></li>
+      <li><a href="#campaigns">Campaigns</a></li>
+      <li><a href="#editorial">Editorial</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker-strip">
+  <div class="ticker-track mono">
+    <span><span class="ticker-up">▲</span> FOREX &amp; TRADING</span>
+    <span><span class="ticker-up">▲</span> FINTECH &amp; PAYMENTS</span>
+    <span><span class="ticker-up">▲</span> iGAMING &amp; REGULATED MARKETS</span>
+    <span><span class="ticker-up">▲</span> COMPLIANCE-AWARE COPY</span>
+    <span><span class="ticker-up">▲</span> MULTI-MARKET CAMPAIGNS</span>
+    <span><span class="ticker-up">▲</span> FOREX &amp; TRADING</span>
+    <span><span class="ticker-up">▲</span> FINTECH &amp; PAYMENTS</span>
+    <span><span class="ticker-up">▲</span> iGAMING &amp; REGULATED MARKETS</span>
+    <span><span class="ticker-up">▲</span> COMPLIANCE-AWARE COPY</span>
+    <span><span class="ticker-up">▲</span> MULTI-MARKET CAMPAIGNS</span>
+  </div>
+</div>
+
+<div id="top"></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Available for senior content roles</span>
+      <h1>Content that makes <span class="accent">regulated markets</span> sound human.</h1>
+      <p class="hero-sub">I'm Stephen, a senior content writer who turns forex, fintech, and iGaming complexity into copy that converts, complies, and actually sounds like it was written by someone who understands the product. Five-plus years writing for brokers, payment platforms, and regulated operators across global markets.</p>
+      <div class="hero-ctas">
+        <a href="#forex" class="btn btn-primary">View trading &amp; finance work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-blob"></div>
+      <div class="hero-photo"><img src="profile.jpg" alt="Stephen Tiliki"></div>
+      <div class="stat-chip chip-1">
+        <div class="num">5+ yrs</div>
+        <div class="label">Content &amp; copy</div>
+      </div>
+      <div class="stat-chip chip-2">
+        <div class="num">10+</div>
+        <div class="label">Regulated verticals</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">// About</span>
+      <h2>I write for the products people trust with their money.</h2>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p class="lead">Forex brokers, BNPL platforms, payment processors, regulated casinos: different products, same underlying job. Make something complicated, regulated, and high-stakes feel clear enough that a reader trusts it enough to act.</p>
+        <p>I've spent the last five-plus years as a freelance content writer and copywriter working across SaaS, fintech, tech, and e-commerce, for clients including Accelerate Agency, DistantJob, ThinkRemote, and Alibaba Group. Alongside that client work, I've built a deep, independent portfolio of forex, payments, and iGaming content, the kind of writing that has to survive contact with compliance teams, not just editors.</p>
+        <p>I'm currently completing an MSc in Digital Marketing and Analytics at NOVA IMS in Lisbon, which sharpened something I already cared about: writing that's accountable to data, not just to a brief. I want to know what converts, what a reader actually does after reading a piece, and why.</p>
+        <p>I review other writers' drafts regularly too, whether that's tightening an AI-assisted first pass before it reaches a client or giving feedback to a fellow freelancer on a shared project. I think editorial standards are a discipline you maintain for a team, not just a skill you keep for yourself.</p>
+        <div class="client-tags">
+          <span class="client-tag">Accelerate Agency</span>
+          <span class="client-tag">DistantJob</span>
+          <span class="client-tag">ThinkRemote</span>
+          <span class="client-tag">Alibaba Group</span>
+          <span class="client-tag">Investment Visa / Harland &amp; Poston</span>
+        </div>
+      </div>
+      <div class="process-list">
+        <div class="process-item">
+          <div class="process-num">01</div>
+          <div>
+            <h4>Understand the regulation before the brief</h4>
+            <p>I read the actual licensing and compliance context first (FCA, CySEC, UKGC, MGA) so the copy is accurate before it's persuasive. Nothing kills a brand's credibility faster than a writer who doesn't know what they're not allowed to say.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">02</div>
+          <div>
+            <h4>Write for the reader's actual hesitation</h4>
+            <p>People hesitate before funding a trading account, claiming a bonus, or trusting a BNPL provider with their credit. I write toward that hesitation directly instead of writing around it.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">03</div>
+          <div>
+            <h4>Build for the format it'll actually live in</h4>
+            <p>A landing page, an email sequence, and a 30-second video script all carry the same brand voice differently. I write knowing where the piece will land, not as generic prose to be cut down later.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <div class="process-num">04</div>
+          <div>
+            <h4>Edit like the deadline is tomorrow</h4>
+            <p>Because in freelance content, it usually is. I hold my own first drafts and the drafts I review to the same bar: cut the throat-clearing, lead with the real claim, make every sentence earn its place.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOREX & TRADING -->
+<section id="forex" class="bg-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">// Forex &amp; Trading</span>
+      <h2>Spreads, leverage, and licensing, written so a beginner understands it and a trader trusts it.</h2>
+      <p>Long-form broker reviews, an SEO trading guide, a full landing page, lifecycle email sequence, video script, and social copy, all built around the language traders and regulators actually use.</p>
+    </div>
+
+    <div class="card-grid">
+      <div class="sample-card">
+        <span class="sample-tag tag-forex">Broker Review</span>
+        <h3>Is FBS Legit? An Honest Review</h3>
+        <p class="excerpt">A full-length review covering regulation (ASIC, CySEC, FSCA), leverage tiers up to 1:3000, account types, and KYC, written to answer the one question every prospective trader actually has.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1BmYEN1-ptxJlGO3aixrgW00GM1dAFQeGYG5TneOf89E/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~1,400 words</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-forex">SEO Pillar Guide</span>
+        <h3>Forex Trading for Beginner's Guide</h3>
+        <p class="excerpt">A comprehensive pillar piece covering market mechanics, technical and fundamental analysis, broker selection, and trading strategy, structured to rank and to actually teach.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/19e9S1hiHRs_mjOkxqqd_VXKv1Y4vxdV60224PW2Pc-o/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~2,800 words</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Landing Page</span>
+        <div class="lp-preview">
+          <div class="lp-headline">Trade 1,000+ markets. Keep your edge.</div>
+          <div class="lp-sub">Forex, indices, commodities and shares on spreads from 0.0 pips.</div>
+          <div class="lp-btn">Open a live account</div>
+        </div>
+        <h3>Broker Landing Page (Spec)</h3>
+        <p class="excerpt">Full conversion-focused landing page: hero, trust strip, account tier comparison, platform section, and compliant risk disclosure copy.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="lp-forex">View full copy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">Spec piece</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid mt" style="margin-top:24px;">
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Email Sequence</span>
+        <h3>Account Welcome Series (3-part)</h3>
+        <p class="excerpt">"Your account's ready. Here's how to not waste the next 10 minutes." A lifecycle sequence from signup through account-type selection to first funding, written to educate before it converts.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="email-forex">View full sequence <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">3 emails</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Video Script</span>
+        <h3>"Built to Hold" — 30s Brand Spot</h3>
+        <p class="excerpt">A 30-second broker brand ad script built around execution speed and fund security, scene-by-scene with VO and on-screen direction.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="video-forex">View script <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">30 sec</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Social Copy</span>
+        <h3>Multi-Platform Social Set</h3>
+        <p class="excerpt">LinkedIn thought-leadership, Meta consumer ad copy, reactive X posts tied to market events, and a YouTube pre-roll hook, four formats, one consistent brand voice.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="social-forex">View posts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">4 formats</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINTECH & PAYMENTS -->
+<section id="fintech">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">// Fintech &amp; Payments</span>
+      <h2>BNPL, payment analytics, and checkout friction, explained without the jargon.</h2>
+      <p>Product reviews, strategic explainers, and a comparison guide spanning consumer fintech and B2B payment infrastructure.</p>
+    </div>
+
+    <div class="card-grid">
+      <div class="sample-card">
+        <span class="sample-tag tag-fintech">Product Review</span>
+        <h3>Affirm Review: Zero Extra Fees, Zero Penalties</h3>
+        <p class="excerpt">A POS lending deep-dive comparing Affirm against credit cards and BNPL competitors, with a transparent star-rated breakdown across pricing, support, and functionality.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/19qEFe9iVC0TKzjp17KsUkyPMSlgYHmJskrLfnAFU-oc/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~1,500 words</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-fintech">Strategic Explainer</span>
+        <h3>How Payment Analytics Enhances Business Agility</h3>
+        <p class="excerpt">A B2B strategic piece reframing payment data from back-office reporting to real-time competitive infrastructure, covering fraud detection, cash flow forecasting, and expansion strategy.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1Qkxqe3KVrAU8ogbBYrlIzqh7UcaSw0mrLtiGZ8S4oUw/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~1,300 words</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-fintech">Comparison Guide</span>
+        <h3>10 Best Shopify Payment Options for 2023</h3>
+        <p class="excerpt">A structured comparison of ten payment gateways with a scannable TL;DR table, fee breakdowns, and a clear framework for merchants choosing between them.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1mCvWhs2kLy6ghk_gPk4a3p6gz_SheXmL/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~2,000 words</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid mt" style="margin-top:24px; grid-template-columns:1fr 1fr 1fr;">
+      <div class="sample-card">
+        <span class="sample-tag tag-fintech">Strategic Explainer</span>
+        <h3>Creating a Frictionless Payment Ecosystem</h3>
+        <p class="excerpt">A breakdown of NFC, mobile wallets, and contactless payment infrastructure, covering both the consumer benefits and the real implementation challenges businesses face.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1LlLYek5JB4bmf4AHPpRmxl6KCvWnsxF6UHWfniQjnmE/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~1,200 words</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Landing Page</span>
+        <div class="lp-preview mint">
+          <div class="lp-headline">Split it. Skip the interest.</div>
+          <div class="lp-sub">Buy now, pay in 4. No hidden fees, no compounding interest.</div>
+          <div class="lp-btn">Check eligibility</div>
+        </div>
+        <h3>BNPL Product Landing Page (Spec)</h3>
+        <p class="excerpt">A consumer fintech landing page covering how-it-works, merchant value proposition, and an honest section on late fees, built to convert without hiding the terms.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="lp-fintech">View full copy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">Spec piece</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Newsletter</span>
+        <h3>Fintech Product Update Newsletter</h3>
+        <p class="excerpt">"You can now split bills with friends in the app." A product-update newsletter covering three feature launches and a member spotlight, written in a warm, direct brand voice.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="newsletter-fintech">Read newsletter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">Spec piece</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IGAMING -->
+<section id="igaming" class="bg-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">// iGaming</span>
+      <h2>Bonus terms, wagering math, and licensing, made honest on purpose.</h2>
+      <p>Regulated gambling content lives or dies on transparency. These pieces show the same instinct HFM needs for trading content: take the part of the terms most operators bury, and lead with it instead.</p>
+    </div>
+
+    <div class="card-grid">
+      <div class="sample-card">
+        <span class="sample-tag tag-igaming">Operator Review</span>
+        <h3>Betway Casino Review 2025</h3>
+        <p class="excerpt">A scored, evidence-based review across licensing, game library, bonus terms, and support, including an honest "where Betway falls short" section most affiliate content skips.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1dQI7RfgGbBGX2DSZOf-L3RFPtnJWWGWY/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~1,600 words</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-igaming">Educational Guide</span>
+        <h3>Wagering Requirements Explained</h3>
+        <p class="excerpt">A complete, plain-English breakdown of playthrough requirements, including a full expected-value worked example showing when a bonus is genuinely worth claiming.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1mHcKAMlwLyO6bxzB3PJPwSY0-kyPQmo7/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~2,200 words</span>
+        </div>
+      </div>
+
+      <div class="sample-card">
+        <span class="sample-tag tag-igaming">Ranking Guide</span>
+        <h3>Best Online Casinos in Canada 2025</h3>
+        <p class="excerpt">A five-operator ranking weighted by licensing and real bonus value rather than headline numbers, with province-specific context on Ontario's regulated iGaming market.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1QkZjRaZ7z-0nD-Hi9uTBy2eWcrrDaBnz/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~2,300 words</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-grid mt" style="margin-top:24px; grid-template-columns:1fr;">
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Newsletter</span>
+        <h3>iGaming Promo Newsletter</h3>
+        <p class="excerpt">"50 free spins land in your account Friday." A promotional newsletter that states wagering terms upfront in the body copy rather than burying them, paired with a genuine responsible-gambling reminder, the same transparency instinct HFM's compliance-aware tone calls for.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="newsletter-igaming">Read newsletter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">Spec piece</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPAIGNS / MULTI-FORMAT -->
+<section id="campaigns">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">// Range Across Formats</span>
+      <h2>The brief rarely stays in one format. Neither do I.</h2>
+      <p>A senior content role means writing the landing page and the banner and the email and the script, in one consistent voice. Here's the same range applied to a third financial vertical: mortgage lending.</p>
+    </div>
+
+    <div class="card-grid" style="grid-template-columns:1fr;">
+      <div class="sample-card" style="flex-direction:row; gap:28px; align-items:center;">
+        <div style="flex:0 0 280px;">
+          <div class="lp-preview" style="min-height:160px;">
+            <div class="lp-headline">We turn "no" into "yes" for rural property loans.</div>
+            <div class="lp-sub">Mortgage brokerage for country people, by country people.</div>
+            <div class="lp-btn">Check your eligibility</div>
+          </div>
+        </div>
+        <div style="flex:1;">
+          <span class="sample-tag tag-format">Landing Page · Lending</span>
+          <h3>Regional Rural Finance — Brand Site Copy</h3>
+          <p class="excerpt">Full-site copy for a rural mortgage brokerage: empathetic brand positioning, loan-type breakdowns, and a clear answer to why rural borrowers get rejected by traditional lenders, and why this one says yes.</p>
+          <div class="sample-meta">
+            <a class="read-link" href="https://docs.google.com/document/d/1JcarpkVugT-O0-U5JYDzXkFVxn5c4b3EIUqsJG2OhM8/edit?usp=sharing" target="_blank" rel="noopener">Read the full copy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+            <span class="word-count">Full site copy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-top:56px;">
+      <span class="section-tag">// Crypto &amp; Adjacent Finance</span>
+      <h2>One more regulated vertical: crypto.</h2>
+    </div>
+    <div class="card-grid" style="grid-template-columns:1fr;">
+      <div class="sample-card">
+        <span class="sample-tag tag-fintech">Buying Guide</span>
+        <h3>Best Places to Buy Bitcoin in the UK</h3>
+        <p class="excerpt">A platform comparison covering Coinbase, Kraken, Binance, eToro, and PayPal, with UK-specific tax guidance (HMRC treatment) and a full step-by-step purchase walkthrough.</p>
+        <div class="sample-meta">
+          <a class="read-link" href="https://docs.google.com/document/d/1UGZgFApdDSzoxFXnJMvrdVyBkdZAjW8ZdIfA-2e4yfA/edit?usp=sharing" target="_blank" rel="noopener">Read the full article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          <span class="word-count">~2,400 words</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDITORIAL / MENTORSHIP -->
+<section id="editorial" class="bg-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">// Editorial &amp; Mentorship</span>
+      <h2>Reviewing other writers' work is part of how I write, not separate from it.</h2>
+      <p>A representative before-and-after edit, with the actual feedback I'd give alongside it. This is the standard I hold my own first drafts to as well.</p>
+    </div>
+
+    <div class="card-grid" style="grid-template-columns:1fr;">
+      <div class="sample-card">
+        <span class="sample-tag tag-format">Before / After Edit</span>
+        <h3>Tightening a Junior / AI-Assisted Draft</h3>
+        <p class="excerpt">A fintech blog intro before and after editing, plus the specific feedback notes I'd give the writer, the kind of review I do regularly on shared freelance projects and client drafts.</p>
+        <div class="sample-meta">
+          <button class="read-link modal-trigger" data-modal="editorial-sample">View edit &amp; feedback <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></button>
+          <span class="word-count">Representative sample</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / FOOTER -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Stephen Tiliki</h4>
+        <p>Senior content writer specialising in forex, fintech, and regulated financial content. Based in Lisbon, Portugal. Available remote or hybrid.</p>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <a href="mailto:stephenpundit@gmail.com">stephenpundit@gmail.com</a>
+        <a href="tel:+351920613332">+351 920 613 332</a>
+      </div>
+      <div>
+        <h4>Browse</h4>
+        <a href="#forex">Forex &amp; Trading</a>
+        <a href="#fintech">Fintech &amp; Payments</a>
+        <a href="#igaming">iGaming</a>
+        <a href="#editorial">Editorial &amp; Mentorship</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Stephen Tiliki. Portfolio built for senior content writer applications.</span>
+      <span>Lisbon, Portugal</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== MODALS ===== -->
+
+<!-- LP Forex -->
+<div class="modal-overlay" id="modal-lp-forex">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">Landing Page Spec</span>
+    <h3>Broker Landing Page — "Trade 1,000+ markets. Keep your edge."</h3>
+    <div class="modal-body">
+<p><strong>HERO</strong><br>
+Headline: Trade 1,000+ markets. Keep your edge.<br>
+Subhead: Forex, indices, commodities and shares on spreads from 0.0 pips. Regulated. Funded in minutes. Built for traders who don't want to wait.<br>
+CTA: Open a live account / Try a free demo</p>
+
+<p><strong>TRUST STRIP</strong><br>
+Regulated by FCA, CySEC, FSCA, DFSA · Funds held in segregated accounts · 1.6 million+ traders worldwide · Award-winning execution speed</p>
+
+<p><strong>WHY TRADE WITH US</strong><br>
+<em>Spreads that respect your strategy</em> — Tight, transparent spreads from 0.0 pips on majors, with no requotes during normal market conditions. What you see on the ticket is what you get filled at, most of the time, and we tell you when it isn't.<br><br>
+<em>Execution that doesn't flinch in volatility</em> — Average execution speed under 13ms. During NFP, during a surprise rate decision, during the moments that actually test a broker, our infrastructure is built to hold.<br><br>
+<em>Your funds, segregated and protected</em> — Client funds sit in segregated accounts with top-tier banking partners, separate from company operating capital. Negative balance protection is standard, not a premium add-on.</p>
+
+<p><strong>CHOOSE YOUR ACCOUNT</strong><br>
+Three tiers: Cent (for testing strategies with minimal risk), Premium (tighter spreads, standard for active retail traders), Zero (raw spreads plus commission, for high-frequency and scalping strategies).</p>
+
+<p><strong>TRADE WHERE YOU ARE</strong><br>
+MT4, MT5, and a proprietary mobile app. Sync your watchlists, alerts and open positions across desktop and mobile. Trade from the platform you already know, or let us show you ours.</p>
+
+<p><strong>RISK DISCLOSURE</strong><br>
+Trading leveraged products carries a high level of risk and may not be suitable for all investors. Before deciding to trade, you should carefully consider your investment objectives, level of experience, and risk appetite. You could lose more than your initial deposit. Full risk warning available before account opening.</p>
+
+<p><strong>FOOTER CTA</strong><br>
+Open your account in under 5 minutes. No paperwork chase, no waiting on hold.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LP Fintech -->
+<div class="modal-overlay" id="modal-lp-fintech">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">Landing Page Spec</span>
+    <h3>BNPL Landing Page — "Split it. Skip the interest. Keep moving."</h3>
+    <div class="modal-body">
+<p><strong>HERO</strong><br>
+Headline: Split it. Skip the interest. Keep moving.<br>
+Subhead: Buy now, pay in 4. No hidden fees, no compounding interest, no surprises on your statement.<br>
+CTA: Check your eligibility (soft check, no credit score impact)</p>
+
+<p><strong>HOW IT WORKS</strong><br>
+1. Shop at any partner store, choose us at checkout<br>
+2. Pay 25% today, the rest in three instalments over six weeks<br>
+3. We notify you before every payment. No auto-surprises.</p>
+
+<p><strong>BUILT FOR HOW PEOPLE ACTUALLY SHOP</strong><br>
+No interest if you pay on time. Ever.<br>
+Soft credit check only. Checking your eligibility won't affect your score.<br>
+Real-time approval. Most decisions in under 3 seconds.<br>
+Manage everything in one app. See every active plan, every due date, in one place.</p>
+
+<p><strong>FOR MERCHANTS</strong><br>
+Average 27% increase in basket size · Conversion lift at checkout · Settled in full within 48 hours regardless of customer repayment schedule · No merchant liability for missed customer payments.</p>
+
+<p><strong>THE HONEST PART</strong><br>
+Late payments may incur a fixed fee, capped and disclosed upfront. We don't compound. We don't sell your missed payment to a debt collector on day one. If you're going to miss a payment, message us first; we'd rather work it out with you.</p>
+
+<p><strong>FOOTER CTA</strong><br>
+Check your eligibility. It won't affect your credit score.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Email sequence -->
+<div class="modal-overlay" id="modal-email-forex">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">3-Part Email Sequence</span>
+    <h3>Trading Account Welcome Series</h3>
+    <div class="modal-body">
+<p><strong>EMAIL 1 — sent immediately after signup</strong><br>
+Subject: Your account's ready. Here's how to not waste the next 10 minutes.<br><br>
+Welcome in. Before you fund anything, do this:<br>
+1. Set up two-factor authentication (takes 90 seconds, protects your account)<br>
+2. Explore your demo account first, even if you're experienced. Our platform has its own quirks.<br>
+3. Bookmark our economic calendar. The market doesn't move randomly, it moves on data.<br><br>
+Next email: how to choose between Cent, Premium, and Zero accounts, because the answer isn't "whichever sounds biggest."</p>
+
+<p><strong>EMAIL 2 — sent day 2</strong><br>
+Subject: Cent, Premium, or Zero? Here's how to actually decide.<br><br>
+Most new traders pick an account type based on the name. That's the wrong way round.<br><br>
+Choose Cent if: you're testing a strategy and want real market conditions with minimal capital at risk.<br>
+Choose Premium if: you trade actively and want a balance of tight spreads with no separate commission.<br>
+Choose Zero if: you're scalping or trading high-frequency and the raw spread plus commission model actually saves you money at volume.<br><br>
+If you're not sure, start with Cent. You can upgrade in two clicks once you know your style.</p>
+
+<p><strong>EMAIL 3 — sent day 5, conversion-focused</strong><br>
+Subject: You've explored the demo. Ready for the real thing?<br><br>
+You've had a few days in the demo account. If the platform feels right, here's what funding looks like:<br>
+— Minimum deposit: from $5 depending on account type<br>
+— Funding methods: card, bank transfer, e-wallets, processed in minutes<br>
+— Your funds: held in segregated accounts, separate from company capital<br><br>
+No pressure if you need more time in demo. But if you're ready, it takes about 3 minutes to fund and your first live trade could be today.<br><br>
+<em>Trading leveraged products carries risk to your capital. Past demo performance does not guarantee live results.</em></p>
+    </div>
+  </div>
+</div>
+
+<!-- Video Script -->
+<div class="modal-overlay" id="modal-video-forex">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">Video Script · 30 sec</span>
+    <h3>"Built to Hold" — Broker Brand Spot</h3>
+    <div class="modal-body">
+<p><strong>[0:00–0:04]</strong><br>
+VISUAL: Fast cut of candlestick charts moving, a trader's hand reaching for a phone.<br>
+VO: "Markets don't wait for a good connection."</p>
+
+<p><strong>[0:04–0:10]</strong><br>
+VISUAL: Split screen, a price spike on screen left, an order confirmation landing instantly on screen right.<br>
+VO: "Neither do we. Average execution under 13 milliseconds, even when the market's moving fast."</p>
+
+<p><strong>[0:10–0:17]</strong><br>
+VISUAL: Clean UI shots — MT4, MT5, mobile app, all syncing the same open position.<br>
+VO: "Trade from your desktop. Pick it back up on your phone. Same account, same precision, every platform."</p>
+
+<p><strong>[0:17–0:24]</strong><br>
+VISUAL: Trust badges animating in — FCA, CySEC, segregated funds icon.<br>
+VO: "Regulated. Funds held separately from ours. Built the way trading should have always worked."</p>
+
+<p><strong>[0:24–0:30]</strong><br>
+VISUAL: Logo lockup, CTA button animates in.<br>
+VO: "Open an account in under five minutes."<br>
+ON-SCREEN TEXT: [Broker Name] — Trade with confidence. Capital at risk.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Social Posts -->
+<div class="modal-overlay" id="modal-social-forex">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">Multi-Platform Social Set</span>
+    <h3>Trading Brand Social Copy</h3>
+    <div class="modal-body">
+<p><strong>LINKEDIN (thought-leadership)</strong><br>
+Most new traders lose money in the first 90 days for the same three reasons: no risk management plan, no stop-loss discipline, and trading size that doesn't match account size.<br><br>
+None of these are about market knowledge. They're about process.<br><br>
+We built our Trading Academy around fixing exactly these three things before a trader risks a single live pound. Link in comments.</p>
+
+<p><strong>META / INSTAGRAM (consumer)</strong><br>
+Spreads from 0.0 pips.<br>
+Execution under 13ms.<br>
+Funds held in segregated accounts.<br><br>
+Trading should feel this transparent. Open an account in under 5 minutes. 🔗 in bio.<br>
+<em>[Risk warning: Trading leveraged products carries risk to your capital.]</em></p>
+
+<p><strong>X / TWITTER (reactive)</strong><br>
+NFP just printed hot. USD up across the board. EUR/USD gave back a month of gains in two hours.<br><br>
+If you're not checking your economic calendar before you check your charts, you're trading half-blind.<br><br>
+(We just upgraded ours. Custom alerts now live.)</p>
+
+<p><strong>YOUTUBE PRE-ROLL CAPTION</strong><br>
+"I opened my first trade with no stop-loss and watched it happen in real time." Every trader has a version of this story. Here's how to make sure yours doesn't end the same way. 👇</p>
+    </div>
+  </div>
+</div>
+
+<!-- Newsletter Fintech -->
+<div class="modal-overlay" id="modal-newsletter-fintech">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">Newsletter Spec</span>
+    <h3>Fintech Product Update</h3>
+    <div class="modal-body">
+<p>Subject: You can now split bills with friends in the app</p>
+<p>Hi [First name],<br>Three things shipped this month. Here's the rundown.</p>
+<p><strong>1. Split payments with friends</strong><br>You can now divide any purchase up to 4 ways directly in-app. Everyone gets their own payment schedule, you don't have to chase anyone for their share, and we handle the reminders.</p>
+<p><strong>2. Faster eligibility checks</strong><br>We rebuilt the backend behind our soft credit checks. Average decision time dropped from 8 seconds to under 3. You'll notice it next time you check out.</p>
+<p><strong>3. A cleaner "Upcoming payments" view</strong><br>All your active plans, sorted by due date, with a single tap to pay early if you want to clear something off your plate sooner.</p>
+<p><strong>Member spotlight</strong><br>We asked 200 of you what feature you wanted next. "A way to see my full payment history at a glance" won by a landslide. It's already in development, more on that next month.</p>
+<p>Thanks for being here,<br>The Team<br><br><em>P.S. Referral bonuses are live again this month. Send your link, you both get £10 when your friend makes their first purchase.</em></p>
+    </div>
+  </div>
+</div>
+
+<!-- Newsletter iGaming -->
+<div class="modal-overlay" id="modal-newsletter-igaming">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">Newsletter Spec</span>
+    <h3>iGaming Promo Newsletter</h3>
+    <div class="modal-body">
+<p>Subject: 50 free spins land in your account Friday. No deposit needed.</p>
+<p>Hey [First name],<br>Quick one. This Friday at midnight, every verified player gets 50 free spins on [Featured Slot], no deposit required.</p>
+<p><strong>The details, upfront, no fine print games:</strong><br>
+— Wagering: 35x winnings (bonus-only basis, not deposit-inclusive)<br>
+— Max cashout from these spins: £100<br>
+— Time to clear: 7 days from credit<br>
+— Eligible game: [Featured Slot] only</p>
+<p>We're telling you the wagering terms in the email, not three clicks deep in a T&amp;Cs page, because we'd rather you know what you're claiming before you claim it.</p>
+<p><strong>Also live this week</strong><br>Our live casino floor added two new tables this week, including a high-limit blackjack table for the players who've been asking. Evolution-powered, same dealers you already recognise.</p>
+<p><strong>A responsible reminder</strong><br>If gambling stops being fun, that's the signal to take a break, not push through. Set a deposit limit or a cooling-off period anytime from your account settings. We'll never make that hard to find.</p>
+<p>See you at the tables,<br>The Team<br><br><em>18+. Gamble responsibly. BeGambleAware.org</em></p>
+    </div>
+  </div>
+</div>
+
+<!-- Editorial Sample -->
+<div class="modal-overlay" id="modal-editorial-sample">
+  <div class="modal-box">
+    <button class="modal-close" data-close>✕</button>
+    <span class="sample-tag tag-format modal-tag">Before / After + Feedback</span>
+    <h3>Tightening a Junior / AI-Assisted Draft</h3>
+    <div class="modal-body">
+<p>Reviewing other writers' drafts is a regular part of how I work, whether that's giving feedback to a fellow freelancer on a shared project or tightening an AI-assisted first draft before it goes to a client. Here's a representative example: a junior draft for a fintech blog intro, my edit, and the feedback I'd actually give.</p>
+
+<p><strong>BEFORE</strong><br>
+<em>"In today's fast-paced digital world, payment analytics has become an increasingly important tool for businesses of all sizes. Companies are leveraging data-driven insights to make better decisions and stay ahead of the competition. In this article, we will explore the many benefits of payment analytics and how it can help your business grow and succeed in the modern marketplace."</em></p>
+
+<p><strong>AFTER</strong><br>
+<em>"Most businesses still treat payment data as a reporting afterthought, something to glance at monthly rather than act on in real time. That's a mistake. Payment analytics, used properly, is one of the fastest signals you have for customer behaviour, fraud risk, and cash flow health. Here's how to actually use it."</em></p>
+
+<p><strong>FEEDBACK NOTES</strong><br>
+— Cut the "in today's fast-paced digital world" opener. It's a placeholder sentence that could sit on top of any article about any topic; it tells the reader nothing about payment analytics specifically.<br><br>
+— "Leveraging data-driven insights" is jargon doing the job a plain sentence should do. Say what the insight actually is.<br><br>
+— Lead with a real claim or tension, not a topic announcement. "We will explore the benefits of X" tells the reader what you're about to do instead of just doing it.<br><br>
+— Kept the structure of paragraph two largely intact, the underlying logic was sound, it just needed the throat-clearing removed.<br><br>
+— General rule I give junior writers: if you could swap the product name in your intro for a competitor's and it would still read fine, the intro isn't doing its job yet.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Modal logic
+  document.querySelectorAll('.modal-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = 'modal-' + btn.getAttribute('data-modal');
+      const overlay = document.getElementById(id);
+      if(overlay){ overlay.classList.add('active'); document.body.style.overflow='hidden'; }
+    });
+  });
+  document.querySelectorAll('.modal-overlay').forEach(overlay => {
+    overlay.addEventListener('click', (e) => {
+      if(e.target === overlay || e.target.hasAttribute('data-close')){
+        overlay.classList.remove('active');
+        document.body.style.overflow='';
+      }
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-overlay.active').forEach(o => o.classList.remove('active'));
+      document.body.style.overflow='';
+    }
+  });
+</script>
+
+</body>
+</html>
